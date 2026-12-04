@@ -1,0 +1,15 @@
+.title-page {
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.subtitle-page {
+    color: blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+p {
+    line-height: 1.6rem;
+    
+    
+}
